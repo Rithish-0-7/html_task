@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Application Form</title>
+</head>
+
+        <body>
+        <center>
+            <h1>Job Application Form</h1>
+
+            <form>
+
+                    <fieldset>
+                            <legend>Personal Information</legend>
+
+                            <label for="fullname">Full Name:</label><br>
+                            <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name"><br><br>
+
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email"><br><br>
+
+                            <label for="phone">Phone Number:</label><br>
+                            <input type="number" id="phone" name="phone" required placeholder="Enter your phone number"><br><br>
+
+                    </fieldset>
+
+                    <br>
+
+                        <fieldset>
+                                <legend>Job Details</legend>
+
+                                <label for="position">Position Applying For:</label><br>
+                                <input type="text" id="position" name="position" placeholder="e.g. Web Developer"><br><br>
+
+                                <label for="resume">Upload Resume:</label><br>
+                                <input type="file" id="resume" name="resume" title="Upload your resume"><br><br>
+
+                                <label for="experience">Experience Level:</label><br>
+                                <input type="range" id="experience" name="experience" min="0" max="10" title="Years of experience"><br><br>
+
+                                <label for="coverletter">Cover Letter:</label><br>
+                                <textarea id="coverletter" name="coverletter" rows="5" cols="40" placeholder="Write your cover letter here"></textarea>
+
+                        </fieldset>
+
+                    <br>
+
+                    <input type="submit" value="Apply">
+
+            </form>
+        </center>
+        </body>
+</html>

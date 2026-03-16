@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title>
+</head>
+
+    <body>
+        <h1>Student Registration Form</h1>
+
+        <form>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password"><br><br>
+
+                <label for="age">Age:</label><br>
+                <input type="number" id="age" name="age"><br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob"><br><br>
+
+                <label>Gender:</label><br>
+                <input type="radio" id="gender_male" name="gender" value="male">
+                <label for="gender_male">Male</label><br>
+                <input type="radio" id="gender_female" name="gender" value="female">
+                <label for="gender_female">Female</label><br>
+                <input type="radio" id="gender_other" name="gender" value="other">
+                <label for="gender_other">Other</label><br><br>
+
+                <label>Skills:</label><br>
+                <input type="checkbox" id="skill_html" name="skills" value="html">
+                <label for="skill_html">HTML</label><br>
+                <input type="checkbox" id="skill_css" name="skills" value="css">
+                <label for="skill_css">CSS</label><br>
+                <input type="checkbox" id="skill_js" name="skills" value="javascript">
+                <label for="skill_js">JavaScript</label><br>
+                <input type="checkbox" id="skill_java" name="skills" value="java">
+                <label for="skill_java">Java</label><br><br>
+
+                <label for="course">Select Course:</label><br>
+                <select id="course">
+                        <option>Artificial Intelligence</option>
+                        <option>Data Science</option>
+                        <option>Computer Science</option>
+                        <option>Information Technology</option>
+                </select>
+
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+
+        </form>
+    </body>
+</html>
